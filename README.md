@@ -10,6 +10,11 @@
 
 This README documents Step 1 of the 100Hires screening process — installing Cursor IDE, adding the Claude Code and Codex extensions, and setting up this GitHub repository. I documented every step including the confusions I ran into and how I resolved them.
 
+
+## Context
+
+My day-to-day vibe-coding setup has been VS Code + Codex (and earlier, VS Code + manually pasting from ChatGPT). Cursor itself was largely new to me — this task was the first time I'd used it as my primary IDE and set up Claude Code and Codex as Cursor extensions. So a lot of the IDE-specific UI was unfamiliar even though the underlying tools weren't.
+
 ---
 
 ## Tools Installed
